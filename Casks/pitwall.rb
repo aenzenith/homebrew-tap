@@ -1,6 +1,6 @@
 cask "pitwall" do
-  version "1.47.0"
-  sha256 "a41be24bf3d9d9fd070d11e833c4906a9db45be0d84cad01baeee6e01b9b6f1d"
+  version "1.48.1"
+  sha256 "9dc0c13c125a9603e15a56987f557ce222b36b5ace6a57b35ce36f6343e50615"
 
   url "https://github.com/aenzenith/pitwall/releases/download/v#{version}/Pitwall_#{version}_aarch64.dmg"
   name "Pitwall"
